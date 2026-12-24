@@ -4,8 +4,8 @@ Checks Python, Jupyter and model connections.
 ## Tested setup
 - Python: 3.14.11
 - Groq, openai/gpt-oss-20b: text returned
-- Gemini, gemini-3.1-flash-lite: [text returned / error]
-- Ollama, qwen2.5:0.5b: [text returned / error]
+- Gemini, gemini-3.1-flash-lite: [text returned]
+- Ollama, qwen2.5:0.5b: [text returned]
 
 ## Run it (Windows Command Prompt)
 1. py -m venv .venv
